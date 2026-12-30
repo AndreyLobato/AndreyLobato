@@ -1,10 +1,7 @@
 ### Olá Pessoal! 👋😁
 
 
-Meu nome é Andrey Lobato, sou Engenheiro de Computação formado pela UERJ e Analytics Engineer na OlxBrasil! Tenho 2 projetos nesse repositório: 
-
-1 - **churn-predict-trab-final:** Projeto de Análise+Machine Learning cujo objetivo é prever a possibilidade de saída ou não do cliente de um banco.  
-2 - **Youtube-music-top100-analytics:** Projeto de engenharia+analise que busca as bases disponibilizadas no site do youtube sobre as musicas top100 por meio de uma automação(selenium) + acesso aos dados da API youtube e faz algumas análises de dados.
+Meu nome é Andrey Lobato, sou Engenheiro de Computação formado pela UERJ e Analytics Engineer na OlxBrasil! 
 
 
 ## 📊 Estatísticas: 
@@ -24,16 +21,6 @@ Meu nome é Andrey Lobato, sou Engenheiro de Computação formado pela UERJ e An
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AndreyLobato&layout=compact&bg_color=FFFFFF&title_color=151515)
 
-
-## 💻 Principais ferramentas: 
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="Andrey-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Andrey-Numpy" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg">
-  <img align="center" alt="Andrey-Jupyter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg">
-  <img align="center" alt="Andrey-Pandas" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original-wordmark.svg">
-  <img align="center" alt="Andrey-GoogleCloud" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-plain-wordmark.svg">
-</div>
 
   
 ## 📫 Contatos : 
